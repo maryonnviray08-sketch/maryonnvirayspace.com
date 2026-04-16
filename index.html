@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maryonn Viray | Graphic Designer & Editor</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- Tailwind CSS for layout -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        display: ['Orbitron', 'sans-serif'],
+                        body: ['Rajdhani', 'sans-serif'],
+                    },
+                    colors: {
+                        bgDark: '#05020a',
+                        neonPurple: '#8a2be2',
+                        neonPink: '#ff007f',
+                        neonBlue: '#00f3ff',
+                        panelBg: 'rgba(20, 10, 40, 0.6)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Futuristic Styling */
+        body {
+            background-color: #05020a;
+            color: #e2e8f0;
+            background-image: 
+                radial-gradient(circle at 15% 50%, rgba(138, 43, 226, 0.08) 0%, transparent 50%),
+                radial-gradient(circle at 85% 30%, rgba(255, 0, 127, 0.05) 0%, transparent 50%),
+                linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
+            background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px;
+            background-attachment: fixed;
+        }
+
+        .text-glow {
+            text-shadow: 0 0 10px rgba(138, 43, 226, 0.8), 0 0 20px rgba(138, 43, 226, 0.4);
+        }
+
+        .box-glow {
+            box-shadow: 0 0 15px rgba(138, 43, 226, 0.3), inset 0 0 10px rgba(138, 43, 226, 0.1);
+            border: 1px solid rgba(138, 43, 226, 0.4);
+            backdrop-filter: blur(10px);
+        }
+
+        .btn-neon {
+            background: linear-gradient(90deg, #6a1b9a, #8a2be2);
+            box-shadow: 0 0 15px rgba(138, 43, 226, 0.6);
+            transition: all 0.3s ease;
+        }
+
+        .btn-neon:hover {
+            box-shadow: 0 0 25px rgba(138, 43, 226, 0.9), 0 0 10px #ff007f;
+            transform: translateY(-2px);
+        }
+
+        .glitch-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            background: url('https://www.transparenttextures.com/patterns/stardust.png');
+            opacity: 0.1;
+            z-index: 50;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #05020a; }
+        ::-webkit-scrollbar-thumb { background: #8a2be2; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #ff007f; }
+
+        .portfolio-video {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .portfolio-video:hover {
+            transform: scale(1.02);
+            box-shadow: 0 0 20px rgba(0, 243, 255, 0.4);
+            border-color: #00f3ff;
+        }
+    </style>
+</head>
+<body class="font-body antialiased relative">
+    <div class="glitch-overlay"></div>
+
+    <!-- Navigation -->
+    <nav class="fixed w-full top-0 z-40 border-b border-neonPurple/30 box-glow bg-bgDark/80">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="font-display font-bold text-xl tracking-wider text-white text-glow">MV<span class="text-neonPink">.</span></a>
+            <div class="hidden md:flex gap-8 text-sm font-semibold tracking-widest uppercase">
+                <a href="#home" class="hover:text-neonPink transition-colors">Home</a>
+                <a href="#showreel" class="hover:text-neonPink transition-colors">Showreel</a>
+                <a href="#projects" class="hover:text-neonPink transition-colors">Projects</a>
+                <a href="#about" class="hover:text-neonPink transition-colors">About</a>
+            </div>
+            <a href="#contact" class="hidden md:inline-block px-5 py-2 border border-neonPurple text-neonPurple hover:bg-neonPurple hover:text-white transition-all rounded text-sm font-bold uppercase tracking-widest shadow-[0_0_10px_rgba(138,43,226,0.3)]">
+                Hire Me
+            </a>
+        </div>
+    </nav>
+
+    <main class="max-w-6xl mx-auto px-6 pt-32 pb-20">
+        
+        <!-- HERO SECTION -->
+        <section id="home" class="flex flex-col-reverse md:flex-row items-center justify-between gap-12 min-h-[70vh]">
+            <div class="flex-1 space-y-6">
+                <h2 class="text-neonBlue font-display font-bold tracking-widest uppercase text-sm">Graphic Designer & Video Editor</h2>
+                <h1 class="text-5xl md:text-6xl lg:text-7xl font-display font-bold text-white leading-tight">
+                    Hi, I'm <br/>
+                    <span class="text-glow text-transparent bg-clip-text bg-gradient-to-r from-neonPurple to-neonPink">Maryonn Viray</span>
+                </h1>
+                <p class="text-xl text-gray-300 max-w-lg font-medium leading-relaxed">
+                    I create <strong class="text-white">high-retention short-form videos</strong> and dynamic graphic designs for TikTok, Reels, YouTube Shorts, and Brands.
+                </p>
+                <div class="pt-4 flex flex-wrap gap-4">
+                    <a href="#projects" class="btn-neon text-white px-8 py-3 rounded-md font-bold uppercase tracking-widest text-sm inline-flex items-center gap-2">
+                        <i class="ph ph-play-circle text-xl"></i> Watch My Work
+                    </a>
+                    <a href="https://drive.google.com/drive/folders/1WITtjQEkSb-Vix1gsOCPpfUmVrCU9_Oz?usp=sharing" target="_blank" rel="noopener noreferrer" class="border border-neonBlue text-neonBlue hover:bg-neonBlue/10 px-8 py-3 rounded-md font-bold uppercase tracking-widest text-sm inline-flex items-center gap-2 transition-colors box-glow">
+                        <i class="ph-fill ph-folder-open text-xl"></i> Google Drive Portfolio
+                    </a>
+                </div>
+            </div>
+            
+            <div class="flex-1 flex justify-center md:justify-end relative">
+                <!-- Avatar Profile Frame -->
+                <div class="w-64 h-64 md:w-80 md:h-80 rounded-full p-2 border-2 border-neonPurple relative box-glow animate-[pulse_4s_ease-in-out_infinite]">
+                    <!-- This is where your selfie is inserted -->
+                    <img src="my-selfie.jpg" 
+                         alt="Maryonn Viray" 
+                         class="w-full h-full object-cover rounded-full filter contrast-125 saturate-150">
+                </div>
+            </div>
+        </section>
+
+        <!-- SHOWREEL SECTION -->
+        <section id="showreel" class="mt-32 pt-20">
+            <h2 class="text-3xl font-display font-bold uppercase tracking-widest text-white mb-2 text-glow">Showreel</h2>
+            <p class="text-gray-400 text-sm uppercase tracking-widest mb-8 border-b border-white/10 pb-4">High-retention short-form videos / Creative Pacing / Visual Impact</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- SHOWREEL ITEM 1 -->
+                <div class="box-glow rounded-lg overflow-hidden aspect-video relative group bg-black">
+                    <video src="Reels 1.mp4" controls class="w-full h-full object-cover"></video>
+                </div>
+                <!-- SHOWREEL ITEM 2 -->
+                <div class="box-glow rounded-lg overflow-hidden aspect-video relative group bg-black">
+                    <video src="Reels 2.mp4" controls class="w-full h-full object-cover"></video>
+                </div>
+                <!-- SHOWREEL ITEM 3 -->
+                <div class="box-glow rounded-lg overflow-hidden aspect-video relative group bg-black">
+                    <video src="Reels 3.mp4" controls class="w-full h-full object-cover"></video>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS / WORK FOLDER SECTION -->
+        <section id="projects" class="mt-32 pt-20">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-8 border-b border-white/10 pb-4 gap-4">
+                <div>
+                    <h2 class="text-3xl font-display font-bold uppercase tracking-widest text-white mb-2 text-glow">Projects</h2>
+                    <p class="text-gray-400 text-sm uppercase tracking-widest">TikTok / Short-Form / Graphic Design</p>
+                </div>
+                <a href="https://drive.google.com/drive/folders/1WITtjQEkSb-Vix1gsOCPpfUmVrCU9_Oz?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn-neon text-white px-6 py-2 rounded-md font-bold uppercase tracking-widest text-xs inline-flex items-center gap-2">
+                    <i class="ph-fill ph-folder-open text-lg"></i> View Full Google Drive
+                </a>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <!-- PROJECT FILE 1 -->
+                <div class="box-glow rounded-lg p-3 bg-panelBg portfolio-video flex flex-col h-full">
+                    <div class="w-full h-64 bg-black rounded relative overflow-hidden mb-3">
+                        <video src="Videos 1.mp4" controls class="w-full h-full object-cover"></video>
+                        <div class="absolute top-2 left-2 bg-black/60 px-2 py-1 rounded text-xs font-bold text-neonBlue flex items-center gap-1">
+                            <i class="ph-fill ph-video-camera"></i> Edit
+                        </div>
+                    </div>
+                    <h3 class="font-display font-bold text-white text-sm uppercase tracking-wide">Gaming Highlights</h3>
+                    <p class="text-xs text-gray-400 mt-1 uppercase tracking-wider">TikTok Edit</p>
+                </div>
+
+                <!-- PROJECT FILE 2 -->
+                <div class="box-glow rounded-lg p-3 bg-panelBg portfolio-video flex flex-col h-full">
+                    <div class="w-full h-64 bg-black rounded relative overflow-hidden mb-3">
+                        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover opacity-80" alt="Work 2">
+                        <div class="absolute top-2 left-2 bg-black/60 px-2 py-1 rounded text-xs font-bold text-neonPurple flex items-center gap-1">
+                            <i class="ph-fill ph-image"></i> Design
+                        </div>
+                    </div>
+                    <h3 class="font-display font-bold text-white text-sm uppercase tracking-wide">Stream Overlay</h3>
+                    <p class="text-xs text-gray-400 mt-1 uppercase tracking-wider">Graphic Design</p>
+                </div>
+
+                <!-- PROJECT FILE 3 -->
+                <div class="box-glow rounded-lg p-3 bg-panelBg portfolio-video flex flex-col h-full">
+                    <div class="w-full h-64 bg-black rounded relative overflow-hidden mb-3">
+                        <video src="Videos 2.mp4" controls class="w-full h-full object-cover"></video>
+                        <div class="absolute top-2 left-2 bg-black/60 px-2 py-1 rounded text-xs font-bold text-neonPink flex items-center gap-1">
+                            <i class="ph-fill ph-instagram-logo"></i> Reel
+                        </div>
+                    </div>
+                    <h3 class="font-display font-bold text-white text-sm uppercase tracking-wide">Product Showcase</h3>
+                    <p class="text-xs text-gray-400 mt-1 uppercase tracking-wider">IG Reel Edit</p>
+                </div>
+
+                <!-- PROJECT FILE 4 -->
+                <div class="box-glow rounded-lg p-3 bg-panelBg portfolio-video flex flex-col h-full">
+                    <div class="w-full h-64 bg-black rounded relative overflow-hidden mb-3">
+                        <video src="Videos 3.mp4" controls class="w-full h-full object-cover"></video>
+                        <div class="absolute top-2 left-2 bg-black/60 px-2 py-1 rounded text-xs font-bold text-neonBlue flex items-center gap-1">
+                            <i class="ph-fill ph-youtube-logo"></i> Shorts
+                        </div>
+                    </div>
+                    <h3 class="font-display font-bold text-white text-sm uppercase tracking-wide">Vlog Hook</h3>
+                    <p class="text-xs text-gray-400 mt-1 uppercase tracking-wider">YouTube Short</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ABOUT & SKILLS SECTION -->
+        <section id="about" class="mt-32 pt-20 flex flex-col lg:flex-row gap-12">
+            
+            <!-- About Me Text -->
+            <div class="flex-1">
+                <h2 class="text-3xl font-display font-bold uppercase tracking-widest text-white mb-6 text-glow">About Me</h2>
+                <div class="space-y-4 text-gray-300 text-lg">
+                    <p>
+                        I specialize in editing engaging short-form videos and creating visually striking graphics focused on high retention and visual impact. My style utilizes strong hooks, smooth transitions, and dynamic pacing to keep viewers watching until the very end.
+                    </p>
+                    <p>
+                        I have hands-on experience editing content for social media, applying precise cuts, subtitles, sound effects, and zoom transitions to maximize engagement metrics.
+                    </p>
+                    <p>
+                        Whether it's a fast-paced TikTok edit or a sleek graphic design project, I focus on storytelling, aesthetics, and timing to make every piece of media entertaining and effective.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Skills Box -->
+            <div class="flex-1 lg:max-w-md">
+                <div class="box-glow rounded-xl p-8 bg-panelBg h-full">
+                    <h3 class="text-xl font-display font-bold uppercase tracking-widest text-neonBlue mb-6">Skills & Tools</h3>
+                    
+                    <ul class="space-y-5">
+                        <li class="flex items-center gap-4">
+                            <div class="w-10 h-10 rounded bg-neonPurple/20 flex items-center justify-center text-neonPurple border border-neonPurple/50">
+                                <i class="ph-fill ph-video-camera text-xl"></i>
+                            </div>
+                            <span class="text-lg font-medium text-white">Advanced Video Editing</span>
+                        </li>
+                        <li class="flex items-center gap-4">
+                            <div class="w-10 h-10 rounded bg-neonPink/20 flex items-center justify-center text-neonPink border border-neonPink/50">
+                                <i class="ph-fill ph-pen-nib text-xl"></i>
+                            </div>
+                            <span class="text-lg font-medium text-white">Graphic Design</span>
+                        </li>
+                        <li class="flex items-center gap-4">
+                            <div class="w-10 h-10 rounded bg-neonBlue/20 flex items-center justify-center text-neonBlue border border-neonBlue/50">
+                                <i class="ph-fill ph-magic-wand text-xl"></i>
+                            </div>
+                            <span class="text-lg font-medium text-white">Effects & Transitions</span>
+                        </li>
+                        <li class="flex items-center gap-4">
+                            <div class="w-10 h-10 rounded bg-white/10 flex items-center justify-center text-white border border-white/30">
+                                <i class="ph-fill ph-chart-line-up text-xl"></i>
+                            </div>
+                            <span class="text-lg font-medium text-white">Retention Optimization</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES SECTION -->
+        <section class="mt-32 pt-20">
+            <h2 class="text-3xl font-display font-bold uppercase tracking-widest text-white mb-8 text-glow">Services</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                
+                <div class="box-glow rounded-lg p-6 bg-panelBg flex items-center gap-4 border-l-4 border-l-neonPurple">
+                    <i class="ph-fill ph-film-strip text-3xl text-neonPurple"></i>
+                    <div>
+                        <h4 class="font-display font-bold text-white text-lg tracking-wide uppercase">Short-Form Video Editing</h4>
+                        <p class="text-gray-400 text-sm">Dynamic edits designed to grab attention immediately.</p>
+                    </div>
+                </div>
+
+                <div class="box-glow rounded-lg p-6 bg-panelBg flex items-center gap-4 border-l-4 border-l-neonPink">
+                    <i class="ph-fill ph-tiktok-logo text-3xl text-neonPink"></i>
+                    <div>
+                        <h4 class="font-display font-bold text-white text-lg tracking-wide uppercase">TikTok / Reels / Shorts</h4>
+                        <p class="text-gray-400 text-sm">Platform-optimized formats and trending styles.</p>
+                    </div>
+                </div>
+
+                <div class="box-glow rounded-lg p-6 bg-panelBg flex items-center gap-4 border-l-4 border-l-neonBlue">
+                    <i class="ph-fill ph-bezier-curve text-3xl text-neonBlue"></i>
+                    <div>
+                        <h4 class="font-display font-bold text-white text-lg tracking-wide uppercase">Graphic Design</h4>
+                        <p class="text-gray-400 text-sm">Thumbnails, overlays, and brand identity graphics.</p>
+                    </div>
+                </div>
+
+                <div class="box-glow rounded-lg p-6 bg-panelBg flex items-center gap-4 border-l-4 border-l-white">
+                    <i class="ph-fill ph-subtitles text-3xl text-white"></i>
+                    <div>
+                        <h4 class="font-display font-bold text-white text-lg tracking-wide uppercase">Captions & Subtitles</h4>
+                        <p class="text-gray-400 text-sm">Engaging, animated text overlays to retain viewers.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER & CONTACT -->
+    <footer id="contact" class="mt-20 border-t border-neonPurple/30 box-glow bg-bgDark/90 pt-16 pb-8">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-4xl font-display font-bold uppercase tracking-widest text-white mb-6 text-glow">Let's Work Together</h2>
+            <p class="text-gray-400 mb-10 max-w-xl mx-auto">Looking for high-quality edits or designs? Drop me a message and let's elevate your content.</p>
+            
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-6 mb-16">
+                <!-- Email -->
+                <a href="mailto:maryonnviray08@gmail.com" class="box-glow bg-panelBg px-6 py-4 rounded-lg flex items-center gap-3 hover:bg-neonPurple/20 transition-colors w-full sm:w-auto">
+                    <i class="ph-fill ph-envelope-simple text-2xl text-neonPurple"></i>
+                    <span class="text-white font-medium">maryonnviray08@gmail.com</span>
+                </a>
+                
+                <!-- Phone -->
+                <a href="tel:+639926407497" class="box-glow bg-panelBg px-6 py-4 rounded-lg flex items-center gap-3 hover:bg-neonPink/20 transition-colors w-full sm:w-auto">
+                    <i class="ph-fill ph-phone text-2xl text-neonPink"></i>
+                    <span class="text-white font-medium">+63 992 640 7497</span>
+                </a>
+            </div>
+
+            <div class="flex justify-center gap-6 mb-12">
+                <a href="#" class="w-12 h-12 rounded-full box-glow flex items-center justify-center text-gray-400 hover:text-white hover:border-neonBlue transition-all">
+                    <i class="ph-fill ph-tiktok-logo text-2xl"></i>
+                </a>
+                <a href="#" class="w-12 h-12 rounded-full box-glow flex items-center justify-center text-gray-400 hover:text-white hover:border-neonBlue transition-all">
+                    <i class="ph-fill ph-instagram-logo text-2xl"></i>
+                </a>
+                <a href="#" class="w-12 h-12 rounded-full box-glow flex items-center justify-center text-gray-400 hover:text-white hover:border-neonBlue transition-all">
+                    <i class="ph-fill ph-youtube-logo text-2xl"></i>
+                </a>
+            </div>
+
+            <p class="text-gray-600 font-display uppercase tracking-widest text-xs">
+                &copy; 2026 Maryonn Viray. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
